@@ -1,0 +1,125 @@
+body{
+    background-color: #000000;
+    margin: 0;
+    padding: 0;
+    color: #ffffff;
+}
+
+h1 {
+    color: #f310ff;
+    text-align: center;
+    margin-top: 20px;
+}
+h2 {
+    color: #0352ff;
+    text-align: center;
+    margin-top: 15px;
+}
+
+p {
+    color: #ffffff;
+    text-align: center;
+    margin-top: 10px;
+}
+
+header{
+    padding: 20px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+    display: flex;
+    justify-content: center;  /* Tengah horizontal */
+    align-items: center;      /* Tengah vertikal */
+    margin-top: 30px;
+    margin: 0;     
+}
+
+footer {
+    background-color: #111;   /* Warna latar gelap */
+    color: #fff;              /* Warna teks */
+    text-align: center;       /* Rata tengah */
+    padding: 15px 10px;       /* Jarak dalam */
+    font-size: 14px;          /* Ukuran teks */
+    font-style: italic;       /* Teks miring */
+    width: 100%;              /* Penuh lebar */
+    margin-top: 30px;         /* Jarak dari konten atas */
+    border-top: 2px solid #333; /* Garis pemisah */
+}
+
+
+#card{
+    margin: 0 auto;
+    text-align: center;
+    max-width: 800px;
+    margin-top: 10px;
+    padding: 20px;
+    background-color: #1a1a1a;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+#idcard {
+    margin-top: 30px;
+    width: 250px;
+    padding: 20px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* Gunakan Google Font pada class ini */
+.nama {
+    font-family: 'Poppins', sans-serif;
+    font-size: 28px;
+    font-weight: bold;
+    color: #FF5733;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 22px;
+    margin: 10px 0;
+    color: #0099FF;
+}
+
+p {
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+/* Teks warna-warni */
+.warna-warni span {
+    display: inline-block;
+    margin: 0 2px;
+    font-weight: bold;
+}
+.warna1 { color: red; }
+.warna2 { color: green; }
+.warna3 { color: blue; }
+.warna4 { color: orange; }
+.warna5 { color: purple; }
+
+/* Bermain dengan jarak */
+.alamat {
+    margin-top: 15px;
+    line-height: 1.5;
+}
+
+#foto {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    border: 2px solid #333;
+}
+
+.italic {
+    font-style: italic;
+}
+
+.bold {
+    font-weight: bold;
+}
